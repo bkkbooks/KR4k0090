@@ -1,0 +1,108 @@
+canonical_identifier: bkk:krp/KR4k0090/v1
+canonical_location: https://kanripo.org/bkk/KR4k0090/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0090_000.yaml, hash: 'sha256:199eae55f2f28d1f31210a1073563ce682713022dcba3b8fb1d186fb316c96cd'}
+  - {seq: 1, filename: KR4k0090_001.yaml, hash: 'sha256:1c9db27e2c0e58a6aa8334810939b63ad952f1c2681e373062ebde8f90e07522'}
+  - {seq: 2, filename: KR4k0090_002.yaml, hash: 'sha256:4298210850bead914f13a46949053bcd478c581f8687ab5427c62f5675931a4a'}
+  - {seq: 3, filename: KR4k0090_003.yaml, hash: 'sha256:20925c8bb2ff56223b9a2b4ff800774777d6da31598e79a8f393ff16b41fe824'}
+  - {seq: 4, filename: KR4k0090_004.yaml, hash: 'sha256:909142206f36957ca316108c16124d3404875d0fd5e902715f3960d92f9985f3'}
+  - {seq: 5, filename: KR4k0090_005.yaml, hash: 'sha256:e9925d3212a71d94b6fdeacb79367db8094be995003e4dbf6a86052e08fbd3ff'}
+  - {seq: 6, filename: KR4k0090_006.yaml, hash: 'sha256:0e578377185dc6013c438156582b3d3aa10183a4e458d1f764936d7ce3e78034'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0090_000.markers.yaml, hash: 'sha256:f291039dbdf5fd9d02799e351c9de700e4f2ae97619ca5c25fbdf7a8fc7d149f'}
+  - {seq: 1, role: markers, filename: assets/KR4k0090_001.markers.yaml, hash: 'sha256:7da8b5ac4a05abe4ee04d8b72f44f9364aa970cd38da9f248b1dc858e8df3c1e'}
+  - {seq: 2, role: markers, filename: assets/KR4k0090_002.markers.yaml, hash: 'sha256:5f9cefcc4f05fe611320c006708b16823f18bece6b0ff4f83b86840d30511a0d'}
+  - {seq: 3, role: markers, filename: assets/KR4k0090_003.markers.yaml, hash: 'sha256:6a84a10db5601bb3f88d29c012417eae0535fd123f7002cbaaf22e3541ae9427'}
+  - {seq: 4, role: markers, filename: assets/KR4k0090_004.markers.yaml, hash: 'sha256:d7cca16888f06d3cbf68c73458a134625c0a02c64c316f663de04603760d05fa'}
+  - {seq: 5, role: markers, filename: assets/KR4k0090_005.markers.yaml, hash: 'sha256:3a2a495af4e0538def663c7fc075a0f63ed779f811830c6f67179d966bbac0a6'}
+  - {seq: 6, role: markers, filename: assets/KR4k0090_006.markers.yaml, hash: 'sha256:633093027d88891f162e501af8ecb395119464ec08937189d414b1e8a767c947'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0090_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 7931
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4k0090_kf_001-h.1
+    span:
+    - body
+    - 0
+    - 7544
+  label: 第二回勸孫婦委曲行情死兒夫演成奇案
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4k0090_kf_002-h.1
+    span:
+    - body
+    - 0
+    - 8744
+  label: 第三回訪案情烏公留意聽口供俠士生疑
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4k0090_kf_003-h.1
+    span:
+    - body
+    - 0
+    - 7242
+  label: 第四回驗屍場撫屍大慟白話報閒話不平
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4k0090_kf_004-h.1
+    span:
+    - body
+    - 0
+    - 7947
+  label: 第五回訊案由公堂飲恨錄實供外界指疵
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4k0090_kf_005-h.1
+    span:
+    - body
+    - 0
+    - 93737
+  label: 第六回春阿氏提署受刑德樹堂沿銜訪案
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4k0090_kf_006-h.1
+    span:
+    - body
+    - 0
+    - 9850
+  label: 第十八回述案由歸功翼尉慰幽魂別築佳城
+  type: section
+  level: 1
+metadata:
+  title: 春阿氏謀夫案
+  identifiers:
+    krp: KR4k0090
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0090.xml
+  edition:
+    short: bkk
+hash: sha256:140c1ae14c649a7bd447feea2101d1252f4ca5747ae0e21d0d3727e73d3ad38e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
